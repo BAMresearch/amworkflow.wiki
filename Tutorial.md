@@ -145,3 +145,9 @@ no mesh file in task 230811165245 found, skip...
 Task 230811165245 Downloaded successfully.
 ```
 Previously the terrain looked like this:
+
+![terrain](https://github.com/BAMresearch/amworkflow/assets/102924717/c73cfc81-2a2d-4798-9a7d-285922ff644f)
+
+Now the output looks like this:
+
+![terrain_with_base](https://github.com/BAMresearch/amworkflow/assets/102924717/f481280c-17a8-4fba-b5e8-5975ea77fac1)

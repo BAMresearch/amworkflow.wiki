@@ -1,10 +1,10 @@
 # Get started
-We have 
+In the README. We have 
 * created a new usecase,
 * added a new model profile in it, 
 * tried creating geometry model and meshing them, 
 * edit the model profile,
-in the README. 
+
 
 If you skip that part, it is recommended to have a look on that part. The next part would be introducing other functions which enable you to manage your parametric models better.
 

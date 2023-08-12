@@ -97,7 +97,7 @@ touch adb.py
 ```
 Then, input the code for adding a base:
 ```python
-from amworkflow.src.interface.api import amWorkflow as aw
+from amworkflow.api import amWorkflow as aw
 @aw.engine.amworkflow()
 def geometry_spawn(pm):
     imp = pm.imported_model
